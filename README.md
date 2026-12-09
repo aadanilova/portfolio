@@ -97,7 +97,7 @@ assets/works/       изображения работ
 | packaging, packaging-pasta, packaging-bliny | упаковка «Перекрёсток Select»: паста и блины |
 | modulbank | Модульбанк (учебный проект Skillbox) |
 | jeans | карточки товара для маркетплейса (фриланс) |
-| graceface | GRACEFACE: инфографика (тестовое задание) |
+| graceface | GRACEFACE: инфографика |
 | kaydzo-tioko, kaydzo-01, tioko-01, tioko-02 | KAYDZO и TIOKO: карточки товаров |
 | pouf | пуф с ящиком: инфографика |
 | ai-fashion-a, ai-fashion-b | AI-образы одежды (фриланс) |
